@@ -4,7 +4,7 @@ video_notes.py — 统一的视频笔记生成工具。
 
 用法:
     # 处理整个文件夹
-    python video_notes.py "Y:/课程/Maven AI Evals"
+    python video_notes.py "Y:/courses/your-course"
 
     # 处理单个视频
     python video_notes.py "D:/video.mp4"
@@ -13,7 +13,7 @@ video_notes.py — 统一的视频笔记生成工具。
     python video_notes.py "https://youtu.be/xxx"
 
     # 指定输出到 Obsidian vault
-    python video_notes.py "Y:/课程" --output "E:/obsidian/dicaijuandacong/Course-Notes"
+    python video_notes.py "Y:/课程" --output "E:/obsidian/your-vault/Course-Notes"
 
     # 跳过某些步骤
     python video_notes.py "D:/video.mp4" --skip-frames --skip-enhance
@@ -78,7 +78,7 @@ def _find_skill_dir() -> str:
             if candidates:
                 return str(candidates[-1])
     # 4. Fallback (original)
-    return "C:/Users/Taoge/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
+    return "C:/Users/YOUR_USERNAME/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
 
 def _find_default_vault() -> Path:
     env = os.environ.get("OBSIDIAN_VAULT")
@@ -87,13 +87,13 @@ def _find_default_vault() -> Path:
     home = Path.home()
     # Common vault locations
     for candidate in [
-        home / "Documents" / "Obsidian" / "dicaijuandacong",
-        Path("E:/obsidian/dicaijuandacong"),
-        Path("/Users/taoge/obsidian/dicaijuandacong"),
+        home / "Documents" / "Obsidian" / "your-vault",
+        Path("E:/obsidian/your-vault"),
+        Path("/Users/your-username/obsidian/your-vault"),
     ]:
         if candidate.exists():
             return candidate
-    return Path("E:/obsidian/dicaijuandacong")  # fallback
+    return Path("E:/obsidian/your-vault")  # fallback
 
 SKILL_DIR = _find_skill_dir()
 DEFAULT_VAULT = _find_default_vault()
@@ -228,6 +228,7 @@ def build_user_prompt(srt_text: str, ppt_text: Optional[str], meta: dict,
         "基于上面素材，生成一份**超级详细 + 详略得当**的中文学习笔记。",
         "严格遵循系统消息里定义的百度网盘图文笔记风格。",
         "英文术语保留原文（LLM Judge / RAG / Few-shot 等）。",
+        "⚠️ 隐私保护：所有真实姓名（讲师、学员、投稿人等）一律用化名（如'讲师'、'某同学A'、'某同学B'）替代，绝不出现任何真实姓名。",
         "末尾必须有：📊 知识小结表 + 💬 关键金句 + 📚 关键术语对照。",
         ("必须嵌入所有视频帧。" if frames else "没有视频帧，跳过截图嵌入。"),
     ]
@@ -459,15 +460,15 @@ def main():
         epilog="""
 示例:
   # 处理整个文件夹
-  python video_notes.py "Y:/课程/Maven AI Evals"
+  python video_notes.py "Y:/courses/your-course"
 
   # 处理单个视频
   python video_notes.py "D:/lesson.mp4"
 
   # 指定输出
-  python video_notes.py "D:/video.mp4" --output "E:/obsidian/dicaijuandacong/My-Course"
+  python video_notes.py "D:/video.mp4" --output "E:/obsidian/your-vault/My-Course"
 
-  # 只生成笔记，跳过截图（更快）
+  # 只deep-scribe，跳过截图（更快）
   python video_notes.py "D:/folder" --skip-frames
 
   # 跳过截图和高亮（最快，纯文字版）

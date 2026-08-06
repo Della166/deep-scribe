@@ -11,13 +11,13 @@
 
 ```bash
 # 处理整个课程文件夹
-python video_notes.py "Y:/课程/Maven AI Evals"
+python video_notes.py "Y:/courses/your-course"
 
 # 处理单个视频
 python video_notes.py "D:/lesson.mp4"
 
 # 指定输出到 Obsidian vault
-python video_notes.py "D:/course" --output "E:/obsidian/dicaijuandacong/My-Course"
+python video_notes.py "D:/course" --output "E:/obsidian/your-vault/My-Course"
 
 # 跳过截图（更快，纯文字版）
 python video_notes.py "D:/course" --skip-frames
@@ -73,7 +73,7 @@ video_notes.py (统一入口)
        │
        ├── [Phase 1] extract_frames()  # claude-video /watch 抽 25 帧
        │
-       ├── [Phase 2] generate_note()   # DeepSeek V4 Pro 生成笔记
+       ├── [Phase 2] generate_note()   # DeepSeek V4 Pro deep-scribe
        │       │
        │       ├── 用 parse_srt()      # 解析字幕
        │       ├── 用 parse_ppt()      # 解析 PPT
@@ -87,7 +87,7 @@ video_notes.py (统一入口)
 ## 📁 项目结构
 
 ```
-e:/project/生成笔记/
+/path/to/deep-scribe/
 ├── video_notes.py                 ← 统一入口（用户调用）
 ├── README.md                      ← 本文档
 │
@@ -118,7 +118,7 @@ e:/project/生成笔记/
 ### 场景 1：处理新课程（文件夹）
 
 ```bash
-python video_notes.py "Y:/新课程/" --output "E:/obsidian/dicaijuandacong/新课程"
+python video_notes.py "Y:/your-new-course/" --output "E:/obsidian/your-vault/新课程"
 ```
 
 工具会自动：
@@ -131,7 +131,7 @@ python video_notes.py "Y:/新课程/" --output "E:/obsidian/dicaijuandacong/新�
 ### 场景 2：处理单个视频
 
 ```bash
-python video_notes.py "D:/lesson.mp4" --output "E:/obsidian/dicaijuandacong/Single"
+python video_notes.py "D:/lesson.mp4" --output "E:/obsidian/your-vault/Single"
 ```
 
 ### 场景 3：处理 YouTube 链接
@@ -146,7 +146,7 @@ URL 处理需要走 Claude Code 内的 `/watch` 命令（自动下载 + 抽帧 +
 ### 场景 4：批量处理已有课程
 
 ```bash
-python video_notes.py "Y:/6.16更新的/" --output "E:/obsidian/dicaijuandacong/批量"
+python video_notes.py "Y:/your-course-folder/" --output "E:/obsidian/your-vault/批量"
 ```
 
 ## ⚙️ 高级配置

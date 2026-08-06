@@ -29,9 +29,9 @@ from generate_workshop_note import (  # type: ignore
     parse_srt, call_deepseek, build_user_prompt,
 )
 
-ROOT = Path("e:/project/生成笔记/AI-Evals-Course/Workshops")
-SRC = Path("Y:/6.16更新的/AI Evals For Engineers & PMs - No.1 Course at Maven")
-SKILL_DIR = "C:/Users/Taoge/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
+ROOT = Path("/path/to/deep-scribe/AI-Evals-Course/Workshops")
+SRC = Path("Y:/your-course-folder/AI Evals For Engineers & PMs - No.1 Course at Maven")
+SKILL_DIR = "C:/Users/YOUR_USERNAME/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
 
 # 9 remaining workshops (HW1&2 Braintrust Part 1 already done)
 WORKSHOPS = [

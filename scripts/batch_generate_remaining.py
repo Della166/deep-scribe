@@ -18,8 +18,8 @@ from generate_note import (  # type: ignore
     load_env, parse_srt, build_user_prompt, call_deepseek, PROMPT_PATH, MODEL,
 )
 
-ROOT = Path("e:/project/生成笔记/AI-Evals-Course")
-SRC = Path("Y:/6.16更新的/AI Evals For Engineers & PMs - No.1 Course at Maven")
+ROOT = Path("/path/to/deep-scribe/AI-Evals-Course")
+SRC = Path("Y:/your-course-folder/AI Evals For Engineers & PMs - No.1 Course at Maven")
 
 
 def srt(week: int, name: str) -> Path:

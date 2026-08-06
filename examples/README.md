@@ -6,7 +6,7 @@ This directory shows what the tool produces. Real example is too large to commit
 
 After running:
 ```bash
-python video_notes.py "Y:/My-Course/" --output "E:/obsidian/dicaijuandacong/My-Course"
+python video_notes.py "Y:/My-Course/" --output "E:/obsidian/your-vault/My-Course"
 ```
 
 You get:
@@ -111,6 +111,6 @@ Real run stats from the verified case:
 
 ## 🔗 See Real Output
 
-The verified case lives at: `E:/obsidian/dicaijuandacong/AI-Evals-Course/` (private)
+The verified case lives at: `E:/obsidian/your-vault/AI-Evals-Course/` (private)
 
 To reproduce: clone this repo, set up DeepSeek key, find a course video folder, run the tool.

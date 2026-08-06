@@ -7,7 +7,7 @@ generate_note.py — 用 DeepSeek V4 Pro 把视频课转化为详细中文笔记
         --srt "Y:/.../Lesson 1.srt" \
         --ppt "Y:/.../Lesson 1.pptx" \
         --meta '{"title":"...","course":"...","week":1,"lesson":1}' \
-        --output "e:/project/生成笔记/AI-Evals-Course/Week-01/Lesson-01.md"
+        --output "/path/to/deep-scribe/AI-Evals-Course/Week-01/Lesson-01.md"
 
 依赖:
     pip install python-pptx requests

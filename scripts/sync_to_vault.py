@@ -3,8 +3,8 @@
 sync_to_vault.py — 把生成好的笔记同步到 Obsidian vault。
 
 策略：
-- 课程源目录：e:/project/生成笔记/AI-Evals-Course/
-- Vault 目标：E:/obsidian/dicaijuandacong/AI-Evals-Course/
+- 课程源目录：/path/to/deep-scribe/AI-Evals-Course/
+- Vault 目标：E:/obsidian/your-vault/AI-Evals-Course/
 - 跳过：
   - .raw.md（DeepSeek 原始输出，不需要进 vault）
   - .usage.json（统计文件）
@@ -21,8 +21,8 @@ import shutil
 import sys
 from pathlib import Path
 
-SRC = Path("e:/project/生成笔记/AI-Evals-Course")
-DST = Path("E:/obsidian/dicaijuandacong/AI-Evals-Course")
+SRC = Path("/path/to/deep-scribe/AI-Evals-Course")
+DST = Path("E:/obsidian/your-vault/AI-Evals-Course")
 
 SKIP_SUFFIXES = {".raw.md", ".usage.json"}
 SKIP_BASENAME_KEYWORDS = ["claude-draft", "v4pro-v1"]

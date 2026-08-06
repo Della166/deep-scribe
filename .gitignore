@@ -125,3 +125,6 @@ temp/
 
 config.local.*
 settings.local.*
+
+# Claude Code local state
+.claude/

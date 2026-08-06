@@ -28,9 +28,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from generate_note import load_env, call_deepseek  # type: ignore
 
-ROOT = Path("e:/project/生成笔记/AI-Evals-Course")
-SRC = Path("Y:/6.16更新的/AI Evals For Engineers & PMs - No.1 Course at Maven")
-SKILL_DIR = "C:/Users/Taoge/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
+ROOT = Path("/path/to/deep-scribe/AI-Evals-Course")
+SRC = Path("Y:/your-course-folder/AI Evals For Engineers & PMs - No.1 Course at Maven")
+SKILL_DIR = "C:/Users/YOUR_USERNAME/.claude/plugins/cache/claude-video/watch/0.2.0/skills/watch"
 
 # All videos that need frame extraction (lessons + guests + office hours)
 VIDEOS = [

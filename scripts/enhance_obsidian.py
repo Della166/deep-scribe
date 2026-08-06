@@ -18,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from generate_note import load_env, call_deepseek  # type: ignore
 
-ROOT = Path("e:/project/生成笔记/AI-Evals-Course")
+ROOT = Path("/path/to/deep-scribe/AI-Evals-Course")
 
 # Find all notes to process
 def collect_notes() -> list[tuple[str, Path]]:
