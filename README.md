@@ -169,14 +169,43 @@ python video_notes.py "Y:/6.16更新的/" --output "E:/obsidian/dicaijuandacong/
 参考 `_ab-test/baidu-2min-clip/` 里的样品。
 百度更适合**中文播客/访谈**，DeepSeek 更适合**英文技术课**。
 
-## 📊 已验证案例
+## 📊 示例案例
 
-- ✅ **AI Evals For Engineers & PMs (Maven)** — 41 个视频 → 41 份完整图文笔记
-  - 8 主课 + 10 workshop + 15 客座讲座 + 8 Office Hours
-  - 209 张嵌入截图
-  - 全部带 📊 知识小结表 + 高亮 + Callout
-  - 总成本 ~¥3 (DeepSeek)
-  - 总耗时 ~2 小时（含网络重试）
+### 单个视频（典型用法）
+
+```bash
+python video_notes.py "D:/my-lecture.mp4" --output "./output"
+```
+
+**预期产出**（50 分钟视频）：
+
+| 项 | 数据 |
+|----|------|
+| 笔记 markdown | 300-500 行 |
+| 嵌入截图 | 20-25 张 |
+| 黄色高亮 (`==xxx==`) | 5-8 处 |
+| Obsidian Callout | 2-4 个 |
+| 📊 知识小结表 | 5-10 行 |
+| DeepSeek API 成本 | ~¥0.1 |
+| 总耗时 | 3-5 分钟 |
+
+### 整个课程文件夹
+
+```bash
+python video_notes.py "D:/my-course/" --output "./course-notes"
+```
+
+工具会自动遍历所有视频，每个产出独立的笔记文件。
+
+### 适合的视频类型
+
+| 类型 | 效果 | 备注 |
+|------|------|------|
+| 在线课程（带字幕） | ⭐⭐⭐⭐⭐ | 最佳，字幕直接用 |
+| YouTube 视频 | ⭐⭐⭐⭐⭐ | `/watch` 自动拉字幕 |
+| 访谈 / 播客 | ⭐⭐⭐⭐ | Whisper 兜底转写 |
+| 录屏教程 | ⭐⭐⭐⭐ | UI 操作能截到关键帧 |
+| 纯画面无说话 | ⭐⭐ | Whisper 无能为力，仅靠抽帧 |
 
 ## 🐛 常见问题
 
