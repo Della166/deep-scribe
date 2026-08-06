@@ -1,0 +1,5 @@
+requests>=2.28
+python-pptx>=0.6.21
+
+# Optional: for Baidu Qianfan API integration
+# bce-python-sdk>=0.8.0

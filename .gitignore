@@ -1,0 +1,127 @@
+# === Private / Generated Content (DO NOT COMMIT) ===
+
+# Generated notes (user's private study material)
+AI-Evals-Course/
+*_ab-test/
+*-assets/
+*_tmp/
+_tmp_*/
+
+# Test outputs
+*.raw.md
+*.pre-enhance.md
+*.pre-frames.md
+*.usage.json
+_batch-report-*.json
+_append-summary-report.json
+_enhance-report.json
+_frames-report.json
+_video-notes-report.json
+
+# === Secrets ===
+
+# API keys / credentials
+.env
+.env.*
+!.env.example
+config/.env
+~/.config/video-notes/
+**/credentials.json
+*.pem
+*.key
+
+# === Python ===
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / CI
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# === Editors / IDEs ===
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# Cursor / other AI IDEs
+.cursor/
+
+# === OS ===
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# === Logs / Temp ===
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# === Jupyter ===
+
+.ipynb_checkpoints/
+*.ipynb
+
+# === Local config overrides ===
+
+config.local.*
+settings.local.*
