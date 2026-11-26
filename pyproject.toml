@@ -9,7 +9,7 @@ description = "Turn video lectures into Obsidian image-text notes with DeepSeek 
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [
-    { name = "CK (Taoge)" }
+    { name = "Della166" }
 ]
 requires-python = ">=3.10"
 keywords = [
@@ -63,10 +63,10 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/CKTioge/video-notes"
-"Repository" = "https://github.com/CKTioge/video-notes"
-"Bug Tracker" = "https://github.com/CKTioge/video-notes/issues"
-"Demo Output" = "https://github.com/CKTioge/video-notes/tree/main/examples"
+"Homepage" = "https://github.com/Della166/deep-scribe"
+"Repository" = "https://github.com/Della166/deep-scribe"
+"Bug Tracker" = "https://github.com/Della166/deep-scribe/issues"
+"Demo Output" = "https://github.com/Della166/deep-scribe/tree/main/examples"
 
 [project.scripts]
 video-notes = "video_notes:main"

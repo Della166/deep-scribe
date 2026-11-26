@@ -102,8 +102,8 @@ When reporting bugs, please include:
 
 ## 💬 Discussions
 
-- 💡 Feature ideas → [GitHub Discussions](https://github.com/CKTioge/video-notes/discussions)
-- 🐛 Bugs → [Issues](https://github.com/CKTioge/video-notes/issues)
+- 💡 Feature ideas → [GitHub Discussions](https://github.com/Della166/deep-scribe/discussions)
+- 🐛 Bugs → [Issues](https://github.com/Della166/deep-scribe/issues)
 - 🤝 PRs welcome for any size of contribution
 
 ## 📜 License
