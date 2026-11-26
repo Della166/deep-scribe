@@ -4,7 +4,7 @@
 
 这不是普通课程笔记，而是**工具 UI 实操图文教程**——读者要跟着截图复现操作。所以：
 1. **必须嵌入截图**：每个关键 UI 状态、每个按钮点击、每个界面变化都要配截图
-2. **截图嵌入语法**：`![描述](assets/frame_XXXX.jpg)` —— 文件名严格按 frame manifest 给的
+2. **截图嵌入语法**：`![描述](assets/<笔记名>-assets/frame_XXXX.jpg)` —— 完整路径严格按 frame manifest 的「嵌入路径」列给的写，一个字符都别改
 3. **每张截图要有讲解**：截图下面必须说明"这是什么界面"、"在做什么操作"、"读者要看哪里"
 4. **时间戳保留**：用 `[MM:SS]` 标记，配合作者回看视频
 5. **操作步骤化**：UI 操作要变成"步骤 1 → 步骤 2 → 步骤 3"的可复现清单
@@ -14,7 +14,7 @@
 ```markdown
 ### [02:32] 创建 Project 界面
 
-![Braintrust 创建 Project 的初始界面](assets/frame_0008.jpg)
+![Braintrust 创建 Project 的初始界面](assets/笔记名-assets/frame_0008.jpg)
 
 此时界面上可以看到：
 - 左侧导航栏：**Projects / Datasets / Experiments / Prompts** 四个主 tab
@@ -63,7 +63,7 @@ note_lang: zh-CN
 
 [MM:SS] 开场内容...
 
-![开场画面](assets/frame_0001.jpg)
+![开场画面](assets/笔记名-assets/frame_0001.jpg)
 
 **讲解**：此时屏幕上显示... 讲师正在介绍...
 
@@ -73,7 +73,7 @@ note_lang: zh-CN
 
 [MM:SS] 第一步操作...
 
-![操作截图](assets/frame_XXXX.jpg)
+![操作截图](assets/笔记名-assets/frame_XXXX.jpg)
 
 **界面元素**：
 - ...

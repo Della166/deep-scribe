@@ -48,7 +48,7 @@
 ```markdown
 ##### 1. 子章节 [MM:SS]
 
-![截图描述](assets/frame_0001.jpg)
+![截图描述](assets/笔记名-assets/frame_0001.jpg)
 
 - **要点 1**：...
 - **要点 2**：...
@@ -100,7 +100,7 @@
 如果有提供截图清单（frame manifest），**必须全部嵌入**：
 
 ```markdown
-![具体描述这张截图里有什么](assets/frame_0001.jpg)
+![具体描述这张截图里有什么](assets/笔记名-assets/frame_0001.jpg)
 ```
 
 **alt 文本要具体**：不要写"screenshot1"，要写"Braintrust Projects 列表界面，显示三个实验：dimension-tuples / candidate-user-queries / recipe-bot"。
@@ -131,7 +131,7 @@ template: "baidu-style"
 
 #### 一、<主章节 1> [MM:SS]
 
-![截图](assets/frame_0001.jpg)
+![截图](assets/笔记名-assets/frame_0001.jpg)
 
 - **关键点 1**：xxx
 - **关键点 2**：xxx

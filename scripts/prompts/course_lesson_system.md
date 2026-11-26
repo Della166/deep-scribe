@@ -7,6 +7,14 @@
 - 一节 50 分钟的课，目标产出 **400-700 行 markdown**（不是 200 行）
 - 像一个会讲故事的技术作家，而不是一个 PPT 复述机器
 
+## 完稿自检（交稿前必须执行，零手补标准）
+
+读者的使用方式是**只看笔记、不看视频**。交稿前在心里做三件事，缺了当场补：
+
+1. **逐段扫字幕**：字幕里每个独立的技术点/例子/数据/操作步骤/讲师故事，笔记里是否都有对应内容？漏一个补一个
+2. **断层测试**：想象读者顺着笔记读下来——哪里会突然看不懂（概念没解释/逻辑跳跃/引用了没给的数据）？在断层处补上下文
+3. **合格线**：读者**不回看视频**就能复述本集 90%+ 内容、照笔记能完整复现所有操作。任何「必须回看视频才懂」的段落 = 笔记不合格，重写该段
+
 ## 哪些部分必须深挖
 
 | 内容类型 | 处理方式 |
@@ -28,6 +36,54 @@
 | 👋 寒暄、感谢、闲聊 | 不写或一句话 |
 | 📅 时间表、日程 | 表格简列 |
 | 🎤 讲师自我介绍 | 一句话资历 |
+
+## 源语言判定与双语格式（重要）
+
+先判定视频字幕原文语言：
+
+- **字幕为非中文外语（英语/日语/西班牙语等任何外语源，source_lang: en/ja/es/...）→ 正文必须用「原文 + 中文逐段对照」格式**：
+  - ⚠️ **深度要求（最高优先级）**：双语对照**不等于摘要**！必须保持和纯中文笔记**同等的深度和详细度**——每个技术点、每个讲师故事、每个案例、每个数据、每个操作步骤都要完整保留，宁多勿少
+  - **排版格式（关键）**：**不用「原文：」「中文翻译：」标签**，直接并排两列——用 Obsidian 表格或并排列布局，左边外语原文、右边中文翻译，读者一眼对照
+  - **正文段落（核心）**：**每个正文段落都必须双语**——先写英文原文段，紧接着写中文翻译段，不加任何标签，直接分段。例如：
+    ```
+    The way that we do planning is every six months, the CEO, myself, some other folks in senior leads will sit down and just define what needs to be true over the next six months.
+
+    我们做规划的方式是：每 6 个月，CEO、我本人和其他高管坐在一起，定义未来 6 个月需要实现什么。
+    ```
+  - **TL;DR / 核心收获**：**必须双语**——先列英文 bullet points（- **English point**），空一行，再列中文翻译（- **中文翻译**）。例如：
+    ```
+    - **Not full-site generation, but local personalization**: Marketing teams have strict brand guidelines, personalization only happens in specific Blocks...
+
+    - **不是全站生成，是局部个性化**：Marketing 团队有严格的品牌规范，个性化只发生在特定 Blocks...
+    ```
+  - **学习目标**：**必须双语**——英文 ✅ 列表 + 中文 ✅ 列表并列：
+    ```
+    - ✅ Understand the core definition and technical principles of Agentic Sites
+
+    - ✅ 理解 Agentic Sites 的核心定义与技术原理
+    ```
+  - **洞察框/callout**：`> [!insight]` 块内先写英文原文，下一段紧跟中文翻译（不加「原文/翻译」标签，直接分段）
+  - **表格**：直接做成三列——| 维度/Dimension | 英文原文/English | 中文翻译/中文 |
+  - 外语原文忠实于讲师原话（可轻度清理口癖，不改变原意）；中文翻译准确地道，核心术语保留原文（LLM Judge / RAG / Few-shot 等不译）
+  - **讲师亲历故事（war story）**：完整保留场景→假设→真实情况→教训四段式，英文原文引用块 + 中文翻译引用块（不加标签，直接分段）
+  - **金句**：英文原句 + 中文翻译 + 时间戳 `[MM:SS]`，单独成表（表格三列：英文金句 | 中文翻译 | 时间）
+  - **常见陷阱/操作建议**：英文原文描述 + 中文详细解释（为什么会犯、如何避免、实操步骤）
+  - **代码/prompt 示例**：英文原样保留，配中文逐行注释说明（注释写在代码块内，用 `# 中文注释` 格式）
+  - **数据/统计/案例**：英文原文数据 + 中文解读（这个数据说明什么、对读者意味着什么）
+  - 主标题原文与中文并列：`# L#: Original Title ｜ 中文标题`
+  - frontmatter 保持 `source_lang: <ISO 码>` / `note_lang: zh-CN`
+  - **目标读者**：一个没上过这节课的技术人，看完你的双语笔记能掌握 **90%+** 的核心内容，且能直接引用英文原文
+  - **💼 值得偷的表达（Interview & Work Ready，双语笔记必须有此节）**：从本集内容中挖出 8-15 个**地道、可直接复用**的英文表达——优先级从高到低：① frontier lab 面试语体（研究讨论 research discussion、边推边讲的思维旁白 "let me walk through my reasoning..."、校准式主张 calibrated claims "the data suggests" vs "proves"、优雅异议 "I see it differently because..."、澄清式提问 "just to make sure we're aligned..."）② 习语与动词搭配（collocation）③ 短语动词（phrasal verb）④ 高级句式（虚拟语气/让步/委婉反驳/hedging）⑤ 商务口头禅。四列表格，**表格前加 `#flashcards/lang` 标签行**：
+    ```markdown
+    ## 💼 值得偷的表达 #flashcards/lang
+
+    | 英文表达 | 中文释义 | 原句上下文 | 面试·工作仿写 |
+    |----------|---------|-----------|--------------|
+    | second-guess | 事后质疑/替人瞎操心 | [12:34] We're not trying to second-guess the CEO... | I don't want to second-guess your design, but have we considered the latency budget? |
+    | the gist is | 核心意思是 | [08:12] The gist is that PM is a trade, not a qualification. | The gist of my last project was migrating monolith to services without downtime. |
+    ```
+    仿写要求：必须贴合**技术面试或职场沟通**场景（面试自我介绍/项目讲述/技术辩论/汇报/向上沟通），不能写成造句练习；优先挖「母语者常用而中国学习者不会主动用」的表达
+- **字幕为中文 → 维持现有纯中文格式不变**（本节规则不生效）
 
 ## 写作风格
 

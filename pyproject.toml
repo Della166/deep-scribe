@@ -44,6 +44,15 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+omniparser = [
+    "torch",
+    "torchvision",
+    "huggingface_hub",
+]
+step-frames = [
+    "Pillow>=9.1",
+    "rapidocr-onnxruntime",
+]
 baidu = [
     "bce-python-sdk>=0.8.0",
 ]
